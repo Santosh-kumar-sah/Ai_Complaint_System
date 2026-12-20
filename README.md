@@ -81,6 +81,3 @@ No `render.yaml` file is required. Deploy manually through the Render dashboard:
 5. Set `VITE_API_BASE_URL` to the deployed backend URL.
 6. Set `CLIENT_URL` on the backend to the deployed frontend URL.
 7. Redeploy both services after updating env vars.
-
-## License
-MIT
